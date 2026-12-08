@@ -310,6 +310,18 @@ footer a:hover{color:var(--bg)}
 .clients span:hover{background:var(--gold);color:var(--bg);transform:translateY(-4px) rotate(-2deg)}
 @media (max-width:900px){.reviews{grid-template-columns:1fr}.rev-score .big{font-size:52px}.rev-top{padding:26px}.who .pill{margin-left:0}}
 @media (prefers-reduced-motion:reduce){.stars i{opacity:1;transform:none}}
+/* calmer labels */
+.tags{gap:8px 22px;margin-top:34px}
+.tag,.tag[style*="green"]{background:none;border:0;padding:0;border-radius:0;color:var(--muted);font-weight:500}
+.tag::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--green);margin-right:8px;vertical-align:2px}
+.tag:hover{transform:none;color:var(--gold)}
+.markets{gap:8px 18px}
+.mk{background:none;border:0;box-shadow:none;padding:0;animation:none}
+.socials{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px;margin-top:28px}
+.socials a{position:relative;color:var(--mist);font-weight:600;font-size:15px;padding-bottom:3px}
+.socials a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--green);transition:width .3s}
+.socials a:hover{color:var(--bg)}
+.socials a:hover::after{width:100%}
 </style>
 </head>
 <body>
@@ -551,7 +563,7 @@ footer a:hover{color:var(--bg)}
         <div class="play"></div>
         <h2>Founder of BSELN on YouTube</h2>
         <p>I founded and grew BSELN, an online education platform for digital content and student learning. I built its audience with video SEO, keyword research, content planning and analytics.</p>
-        <a href="https://youtube.com/bseln" target="_blank" rel="noopener" class="btn primary">Visit the channel ▶</a>
+        <a href="https://www.youtube.com/@BSELN" target="_blank" rel="noopener" class="btn primary">Visit the channel ▶</a>
       </div>
       <div class="stats">
         <div class="stat"><div class="num" data-to="150" data-suf="K+">150K+</div><div class="lbl">YouTube subscribers</div></div>
@@ -601,10 +613,12 @@ footer a:hover{color:var(--bg)}
     <div class="links rv">
       <a class="btn primary confetti" href="mailto:uffaqzahra110@gmail.com">✉️ uffaqzahra110@gmail.com</a>
       <a class="btn wa" href="https://wa.me/923047239192" target="_blank" rel="noopener">WhatsApp</a>
-      <a class="btn li" href="https://linkedin.com/in/uffaqzahra" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn ig" href="https://instagram.com/uffaqzahra" target="_blank" rel="noopener">Instagram</a>
-      <a class="btn web" href="https://www.fiverr.com/uffaqzahra" target="_blank" rel="noopener">Fiverr</a>
-      <a class="btn web" href="https://youtube.com/bseln" target="_blank" rel="noopener">YouTube · BSELN</a>
+    </div>
+    <div class="socials rv">
+      <a href="https://linkedin.com/in/uffaqzahra" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://instagram.com/uffaqzahra" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.fiverr.com/uffaqzahra" target="_blank" rel="noopener">Fiverr</a>
+      <a href="https://www.youtube.com/@BSELN" target="_blank" rel="noopener">YouTube · BSELN</a>
     </div>
   </div>
 </section>
@@ -612,7 +626,7 @@ footer a:hover{color:var(--bg)}
 <footer>
   <div class="wrap">
     <span>© <span id="y">2026</span> Uffaq Zahra · Made with ☕ and 📈</span>
-    <span><a href="https://www.fiverr.com/uffaqzahra" target="_blank" rel="noopener">Fiverr</a> · <a href="https://github.com/uffaqzahra110-gif" target="_blank" rel="noopener">GitHub</a> · <a href="https://youtube.com/bseln" target="_blank" rel="noopener">YouTube</a></span>
+    <span><a href="https://www.fiverr.com/uffaqzahra" target="_blank" rel="noopener">Fiverr</a> · <a href="https://github.com/uffaqzahra110-gif" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.youtube.com/@BSELN" target="_blank" rel="noopener">YouTube</a></span>
   </div>
 </footer>
 
